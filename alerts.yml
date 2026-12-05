@@ -1,3 +1,4 @@
+/.github/workflows/
 name: BCN flat alerts
 on:
   schedule:
