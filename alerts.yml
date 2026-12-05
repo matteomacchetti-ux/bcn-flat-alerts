@@ -1,0 +1,30 @@
+name: BCN flat alerts
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # every 30 minutes (GitHub may start a few minutes late)
+  workflow_dispatch:          # lets you press "Run workflow" by hand
+permissions:
+  contents: write
+concurrency: flat-alerts
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python flats.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Save what has been seen
+        run: |
+          git config user.name "flat-alerts"
+          git config user.email "flat-alerts@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "update seen listings"
+          git push
