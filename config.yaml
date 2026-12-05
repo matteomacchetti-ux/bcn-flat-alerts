@@ -1,0 +1,91 @@
+# ------------------------------------------------------------------
+# WHAT YOU ARE LOOKING FOR  (edit this part freely)
+# A flat is only rejected when a value is KNOWN and outside the limit.
+# If the price or bedrooms cannot be read, the flat is still sent (shown as "?").
+# ------------------------------------------------------------------
+criteria:
+  max_rent: 2200        # €/month
+  min_rent: 500         # drops parking spaces and storage rooms
+  min_bedrooms: 2
+  min_m2: 40            # ASSUMPTION: change to your minimum size
+  # One of these must appear in the link, title or first part of the listing text.
+  # Accents and hyphens do not matter. Empty list = all of Barcelona.
+  zones:
+    # the areas you named
+    - clot
+    - sant marti
+    - sagrada
+    - sant gervasi
+    - eixample
+    # ASSUMPTION: neighbourhoods inside those districts, because many sites only
+    # write the neighbourhood name. Delete any line you do not want.
+    - camp de l'arpa
+    - poblenou
+    - provencals
+    - llacuna
+    - vila olimpica
+    - diagonal mar
+    - fort pienc
+    - sant antoni
+    - galvany
+    - bonanova
+    - putxet
+  # Not a home: rejected when the word is in the last part of the link or in the first
+  # three words of the title (where the property type is normally written).
+  exclude_types: [local, locales, oficina, oficinas, office, despacho, nave, trastero,
+                  commercial, comercial, edificio, solar, parking, garaje, garatge]
+  # Rejected when the word is anywhere in the title or the link (whole words only).
+  exclude_keywords: [temporada, vacacional, tourist]
+
+settings:
+  delay_seconds: 2          # pause between requests to the same site, to stay polite
+  max_new_per_agency: 15    # safety cap of new flats opened per agency per run
+  alert_on_first_run: false  # false = first run only memorises what is already published
+
+# ------------------------------------------------------------------
+# AGENCIES
+# urls:         rental listing page(s), ideally sorted by newest
+# link_pattern: regex that matches ONLY links to individual flats
+# To add one:   python flats.py --probe "https://agency.com/alquiler"
+# ------------------------------------------------------------------
+agencies:
+  - name: aProperties
+    urls: ["https://www.aproperties.es/pisos-alquiler-barcelona", "https://www.aproperties.es/aticos-alquiler-barcelona"]
+    link_pattern: 'aproperties\.es/barcelona/[^/]+/[a-z]{2}\d{5,}-'
+
+  - name: SH Barcelona
+    urls: ["https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona"]
+    link_pattern: '/alquiler-pisos/larga-estancia/barcelona/[^/]+/[a-z]+-ref-'
+
+  - name: Lucas Fox
+    urls: ["https://www.lucasfox.es/alquilar-vivienda/espana/barcelona/barcelona-ciudad.html"]
+    link_pattern: '/alquilar-vivienda/espana/barcelona/barcelona-ciudad/.+/[a-z]+\d{4,}\.html'
+
+  - name: Engel & Völkers
+    urls: ["https://www.engelvoelkers.com/es/es/inmuebles/res/alquiler/inmobiliario/cataluna/barcelona"]
+    link_pattern: '/es/es/exposes/[0-9a-f-]{36}'
+
+  - name: Finques Feliu
+    urls: ["https://finquesfeliu.es/alquiler-inmuebles"]
+    link_pattern: '/alquiler-inmuebles/barcelona/[0-9a-f-]{36}'
+
+  - name: Housfy
+    urls: ["https://housfy.com/alquiler-pisos/barcelona"]
+    link_pattern: '/alquiler-pisos/p/barcelona/.+-\d{5,}'
+
+  - name: Finques Marbà
+    urls: ["https://www.finquesmarba.com/alquiler/"]
+    link_pattern: 'finquesmarba\.com/\?property='
+
+  - name: Loca Barcelona
+    urls: ["https://www.locabarcelona.com/en/property-status/long-term-rental/"]
+    link_pattern: 'locabarcelona\.com/en/property/'
+
+  - name: Finques Teixidor
+    urls: ["https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm"]
+    link_pattern: '/alquiler-pisos-barcelona\.cfm/ID/\d+'
+
+  # Landlord company that rents its own flats directly (added from the link you sent).
+  - name: Onix Renta
+    urls: ["https://www.onixrenta.com/viviendas/"]
+    link_pattern: 'onixrenta\.com/viviendas/\d+\.[^/]+\.html'
