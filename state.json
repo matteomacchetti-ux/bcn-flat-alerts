@@ -81,7 +81,11 @@
    "https://www.engelvoelkers.com/es/es/exposes/c13ce276-b7f6-547e-bed9-13ea330aee33": "2026-12-08T10:27:34+00:00",
    "https://www.engelvoelkers.com/es/es/exposes/4d330f88-2811-5d9b-8fb5-d32c465dafaa": "2026-12-08T10:27:34+00:00",
    "https://www.engelvoelkers.com/es/es/exposes/a84795a0-3828-536f-b1fa-a1fc4b082874": "2026-12-08T10:27:34+00:00",
-   "https://www.engelvoelkers.com/es/es/exposes/fe9b314b-df63-5981-a2f5-05cf6f080c43": "2026-12-08T10:27:34+00:00"
+   "https://www.engelvoelkers.com/es/es/exposes/fe9b314b-df63-5981-a2f5-05cf6f080c43": "2026-12-08T10:27:34+00:00",
+   "https://www.engelvoelkers.com/es/es/exposes/fa502499-0ac2-597e-ac79-61b67b13c0fa": "2026-12-08T15:59:28+00:00",
+   "https://www.engelvoelkers.com/es/es/exposes/d0919258-76ec-5c2b-b8c7-ad8bddd712ae": "2026-12-08T15:59:28+00:00",
+   "https://www.engelvoelkers.com/es/es/exposes/c51f28b1-fb4e-596e-a843-1c6344af70a3": "2026-12-08T15:59:28+00:00",
+   "https://www.engelvoelkers.com/es/es/exposes/71c3dd67-43fc-5409-b9da-7a12184d7217": "2026-12-08T15:59:28+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -153,7 +157,7 @@
  },
  "Onix Renta": {
   "seen": {},
-  "zero_runs": 5,
+  "zero_runs": 6,
   "baseline": false
  }
 }
