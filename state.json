@@ -83,7 +83,7 @@
    "https://www.engelvoelkers.com/es/es/exposes/a84795a0-3828-536f-b1fa-a1fc4b082874": "2026-12-08T10:27:34+00:00",
    "https://www.engelvoelkers.com/es/es/exposes/fe9b314b-df63-5981-a2f5-05cf6f080c43": "2026-12-08T10:27:34+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "Finques Feliu": {
@@ -116,7 +116,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -153,7 +153,7 @@
  },
  "Onix Renta": {
   "seen": {},
-  "zero_runs": 3,
+  "zero_runs": 4,
   "baseline": false
  }
 }
