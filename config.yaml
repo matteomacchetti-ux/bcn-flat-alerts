@@ -85,7 +85,32 @@ agencies:
     urls: ["https://www.finquesteixidor.com/ca/alquiler-barcelona.cfm"]
     link_pattern: '/alquiler-pisos-barcelona\.cfm/ID/\d+'
 
-  # Landlord company that rents its own flats directly (added from the link you sent).
+  # Landlord company that rents its own flats directly. Switched off: its robots.txt
+  # tells all bots except search engines to stay out ("Disallow: /").
   - name: Onix Renta
+    enabled: false
     urls: ["https://www.onixrenta.com/viviendas/"]
     link_pattern: 'onixrenta\.com/viviendas/\d+\.[^/]+\.html'
+
+  # ---- added 8 Dec 2026 ----
+  # Portal, district pages sorted newest first.
+  - name: pisos.com
+    urls: ["https://www.pisos.com/alquiler/pisos-barcelona_capital_eixample/fecharecientedesde-desc/",
+           "https://www.pisos.com/alquiler/pisos-sant_marti/fecharecientedesde-desc/",
+           "https://www.pisos.com/alquiler/pisos-sarria_sant_gervasi/fecharecientedesde-desc/"]
+    link_pattern: 'pisos\.com/alquilar/[^/]+-\d+_\d+/'
+
+  # Rental-only portal. Its "newest first" page is closed to bots, so these are the
+  # area pages in the site's own order.
+  - name: enalquiler
+    urls: ["https://www.enalquiler.com/alquilar/alquiler-pisos-clot_2_4596_9.html",
+           "https://www.enalquiler.com/alquilar/alquiler-pisos-sagrada-familia-barcelona_2_4596_9.html",
+           "https://www.enalquiler.com/alquilar/alquiler-pisos-eixample-barcelona_2_4596_9.html",
+           "https://www.enalquiler.com/alquilar/alquiler-pisos-sant-gervasio_2_4596_9.html",
+           "https://www.enalquiler.com/alquilar/alquiler-pisos-sant-marti-barcelona_2_4596_9.html"]
+    link_pattern: 'enalquiler\.com/alquiler_piso_barcelona/[^/]+_\d+\.html'
+
+  # Fincas Gandia (Eixample / Sant Gervasi), mixed homes and commercial.
+  - name: Alkilando
+    urls: ["https://www.alkilando.com/ads/alquiler/inmueble"]
+    link_pattern: 'alkilando\.com/ad/\d+'
