@@ -89,7 +89,7 @@
    "https://www.engelvoelkers.com/es/es/exposes/c51f28b1-fb4e-596e-a843-1c6344af70a3": "2026-12-08T15:59:28+00:00",
    "https://www.engelvoelkers.com/es/es/exposes/71c3dd67-43fc-5409-b9da-7a12184d7217": "2026-12-08T15:59:28+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "Finques Feliu": {
@@ -124,7 +124,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -265,7 +265,11 @@
    "https://www.pisos.com/alquilar/piso-antiga_esquerra_de_eixample08036-70024542490_109200/": "2026-12-10T06:18:15+00:00",
    "https://www.pisos.com/alquilar/piso-sant_marti_el_poblenou08005-66675740091_518209/": "2026-12-10T08:46:16+00:00",
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08009-70074335540_101800/": "2026-12-10T12:32:26+00:00",
-   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08008-70047125812_101800/": "2026-12-10T12:32:26+00:00"
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08008-70047125812_101800/": "2026-12-10T12:32:26+00:00",
+   "https://www.pisos.com/alquilar/piso-provencals_del_poblenou08018-60012362531_109200/": "2026-12-11T11:09:46+00:00",
+   "https://www.pisos.com/alquilar/piso-provencals_del_poblenou08019-64168455096_101800/": "2026-12-11T11:09:46+00:00",
+   "https://www.pisos.com/alquilar/apartamento-sant_marti_el_poblenou08005-63370092147_105600/": "2026-12-11T11:09:46+00:00",
+   "https://www.pisos.com/alquilar/piso-el_besos_el_maresme08019-63416362754_101800/": "2026-12-11T11:09:46+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -363,7 +367,8 @@
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-eixample_7152157.html": "2026-12-10T08:46:34+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-eixample_7168118.html": "2026-12-10T08:46:34+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-monturiol-el-clot-barcelona_7175373.html": "2026-12-10T16:10:58+00:00",
-   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-eixample_7166898.html": "2026-12-11T05:13:10+00:00"
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-eixample_7166898.html": "2026-12-11T05:13:10+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-sant-marti_7175599.html": "2026-12-11T11:10:17+00:00"
   },
   "zero_runs": 0,
   "baseline": true
