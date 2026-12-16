@@ -100,7 +100,7 @@
    "https://www.engelvoelkers.com/es/es/exposes/016eec0e-3d3d-5298-a266-c1ed4869f30a": "2026-12-15T17:58:27+00:00",
    "https://www.engelvoelkers.com/es/es/exposes/ea94467d-2275-57a0-95f9-17e703507fa1": "2026-12-15T17:58:27+00:00"
   },
-  "zero_runs": 1,
+  "zero_runs": 0,
   "baseline": true
  },
  "Finques Feliu": {
@@ -137,7 +137,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 1,
+  "zero_runs": 0,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -447,7 +447,8 @@
    "https://www.alkilando.com/ad/112686491": "2026-12-08T17:46:30+00:00",
    "https://www.alkilando.com/ad/101098469": "2026-12-08T17:46:30+00:00",
    "https://www.alkilando.com/ad/101098573": "2026-12-08T17:46:30+00:00",
-   "https://www.alkilando.com/ad/98725801": "2026-12-15T16:35:27+00:00"
+   "https://www.alkilando.com/ad/98725801": "2026-12-15T16:35:27+00:00",
+   "https://www.alkilando.com/ad/113316665": "2026-12-16T16:34:47+00:00"
   },
   "zero_runs": 0,
   "baseline": true
