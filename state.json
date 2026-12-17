@@ -24,7 +24,8 @@
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-231p133aid1ede-18189": "2026-12-11T17:59:08+00:00",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-230pr591sac1ta-10726": "2026-12-14T01:28:12+00:00",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sant-andreu/piso-ref-231p36elo1b-13651": "2026-12-14T13:50:37+00:00",
-   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sarria-sant-gervasi/piso-ref-231lep3fsc12-21329": "2026-12-16T10:45:27+00:00"
+   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sarria-sant-gervasi/piso-ref-231lep3fsc12-21329": "2026-12-16T10:45:27+00:00",
+   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/gracia/piso-ref-230p3rot51-21144": "2026-12-17T10:15:46+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -320,7 +321,13 @@
    "https://www.pisos.com/alquilar/piso-eixample_sant_antoni08015-70067197558_518209/": "2026-12-16T11:41:47+00:00",
    "https://www.pisos.com/alquilar/piso-sant_gervasi_la_bonanova08022-70069903135_996754/": "2026-12-16T19:33:53+00:00",
    "https://www.pisos.com/alquilar/apartamento-la_dreta_de_eixample08007-66747956129_105600/": "2026-12-17T06:13:08+00:00",
-   "https://www.pisos.com/alquilar/casa-sant_gervasi_la_bonanova08022-70029981807_105600/": "2026-12-17T06:13:08+00:00"
+   "https://www.pisos.com/alquilar/casa-sant_gervasi_la_bonanova08022-70029981807_105600/": "2026-12-17T06:13:08+00:00",
+   "https://www.pisos.com/alquilar/piso-eixample_sant_antoni-70087007672_104700/": "2026-12-17T10:16:24+00:00",
+   "https://www.pisos.com/alquilar/piso-eixample_sant_antoni-70081148979_104700/": "2026-12-17T10:16:24+00:00",
+   "https://www.pisos.com/alquilar/piso-eixample_sant_antoni-70048270313_104700/": "2026-12-17T10:16:24+00:00",
+   "https://www.pisos.com/alquilar/piso-eixample_sant_antoni-70070676959_104700/": "2026-12-17T10:16:24+00:00",
+   "https://www.pisos.com/alquilar/piso-eixample_sant_antoni-70051836664_104700/": "2026-12-17T10:16:24+00:00",
+   "https://www.pisos.com/alquilar/piso-eixample_sant_antoni-70075517104_104700/": "2026-12-17T10:16:24+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -446,7 +453,8 @@
    "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-calle-dels-enamorats-la-sagrada-familia-barcelona_7179429.html": "2026-12-16T20:38:10+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-calle-de-fluvia-diagonal-mar-i-el-front-maritim-del-poblenou-barcelona_7179540.html": "2026-12-16T20:38:10+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-sants-monjuiec_7179608.html": "2026-12-17T06:13:26+00:00",
-   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-ascensor-sant-marti_7165798.html": "2026-12-17T07:38:10+00:00"
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-ascensor-sant-marti_7165798.html": "2026-12-17T07:38:10+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-y-terraza-gracia_7179687.html": "2026-12-17T10:17:00+00:00"
   },
   "zero_runs": 0,
   "baseline": true
