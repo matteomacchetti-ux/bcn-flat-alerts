@@ -26,7 +26,7 @@
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sant-andreu/piso-ref-231p36elo1b-13651": "2026-12-14T13:50:37+00:00",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sarria-sant-gervasi/piso-ref-231lep3fsc12-21329": "2026-12-16T10:45:27+00:00"
   },
-  "zero_runs": 1,
+  "zero_runs": 0,
   "baseline": true
  },
  "Lucas Fox": {
@@ -138,7 +138,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 1,
+  "zero_runs": 0,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -458,7 +458,7 @@
    "https://www.alkilando.com/ad/98725801": "2026-12-15T16:35:27+00:00",
    "https://www.alkilando.com/ad/113316665": "2026-12-16T16:34:47+00:00"
   },
-  "zero_runs": 3,
+  "zero_runs": 4,
   "baseline": true
  }
 }
