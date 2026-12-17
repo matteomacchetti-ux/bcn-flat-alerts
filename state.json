@@ -318,7 +318,9 @@
    "https://www.pisos.com/alquilar/piso-el_fort_pienc08013-70037181809_109200/": "2026-12-16T05:39:58+00:00",
    "https://www.pisos.com/alquilar/apartamento-esplugues_de_llobregat_centro_urbano-70026300365_100500/": "2026-12-16T06:50:50+00:00",
    "https://www.pisos.com/alquilar/piso-eixample_sant_antoni08015-70067197558_518209/": "2026-12-16T11:41:47+00:00",
-   "https://www.pisos.com/alquilar/piso-sant_gervasi_la_bonanova08022-70069903135_996754/": "2026-12-16T19:33:53+00:00"
+   "https://www.pisos.com/alquilar/piso-sant_gervasi_la_bonanova08022-70069903135_996754/": "2026-12-16T19:33:53+00:00",
+   "https://www.pisos.com/alquilar/apartamento-la_dreta_de_eixample08007-66747956129_105600/": "2026-12-17T06:13:08+00:00",
+   "https://www.pisos.com/alquilar/casa-sant_gervasi_la_bonanova08022-70029981807_105600/": "2026-12-17T06:13:08+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -442,7 +444,8 @@
    "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-calle-dels-enamorats-la-sagrada-familia-barcelona_7178133.html": "2026-12-16T17:14:49+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-calle-de-fluvia-provencals-del-poblenou-barcelona_7179269.html": "2026-12-16T18:03:15+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-calle-dels-enamorats-la-sagrada-familia-barcelona_7179429.html": "2026-12-16T20:38:10+00:00",
-   "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-calle-de-fluvia-diagonal-mar-i-el-front-maritim-del-poblenou-barcelona_7179540.html": "2026-12-16T20:38:10+00:00"
+   "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-calle-de-fluvia-diagonal-mar-i-el-front-maritim-del-poblenou-barcelona_7179540.html": "2026-12-16T20:38:10+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-sants-monjuiec_7179608.html": "2026-12-17T06:13:26+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -458,7 +461,7 @@
    "https://www.alkilando.com/ad/98725801": "2026-12-15T16:35:27+00:00",
    "https://www.alkilando.com/ad/113316665": "2026-12-16T16:34:47+00:00"
   },
-  "zero_runs": 8,
+  "zero_runs": 0,
   "baseline": true
  }
 }
