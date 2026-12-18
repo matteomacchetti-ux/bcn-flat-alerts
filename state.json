@@ -25,7 +25,8 @@
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-230pr591sac1ta-10726": "2026-12-14T01:28:12+00:00",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sant-andreu/piso-ref-231p36elo1b-13651": "2026-12-14T13:50:37+00:00",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sarria-sant-gervasi/piso-ref-231lep3fsc12-21329": "2026-12-16T10:45:27+00:00",
-   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/gracia/piso-ref-230p3rot51-21144": "2026-12-17T10:15:46+00:00"
+   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/gracia/piso-ref-230p3rot51-21144": "2026-12-17T10:15:46+00:00",
+   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/sarria-sant-gervasi/piso-ref-231p58gspbe-2483": "2026-12-18T17:07:18+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -353,7 +354,17 @@
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70027902274_104700/": "2026-12-18T11:35:44+00:00",
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70057217105_104700/": "2026-12-18T11:35:44+00:00",
    "https://www.pisos.com/alquilar/estudio-sant_marti_el_poblenou08005-70008451443_104700/": "2026-12-18T11:35:44+00:00",
-   "https://www.pisos.com/alquilar/estudio-sant_marti_el_poblenou08005-70082999582_104700/": "2026-12-18T11:35:44+00:00"
+   "https://www.pisos.com/alquilar/estudio-sant_marti_el_poblenou08005-70082999582_104700/": "2026-12-18T11:35:44+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08009-70071033769_535875/": "2026-12-18T17:07:55+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70039302800_535875/": "2026-12-18T17:07:55+00:00",
+   "https://www.pisos.com/alquilar/piso-antiga_esquerra_de_eixample08011-70009391953_535875/": "2026-12-18T17:07:55+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70073451425_535875/": "2026-12-18T17:07:55+00:00",
+   "https://www.pisos.com/alquilar/piso-antiga_esquerra_de_eixample08011-70032379237_535875/": "2026-12-18T17:07:55+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08008-70030724313_535875/": "2026-12-18T17:07:55+00:00",
+   "https://www.pisos.com/alquilar/piso-antiga_esquerra_de_eixample08036-70022630229_535875/": "2026-12-18T17:07:55+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70079083280_535875/": "2026-12-18T17:07:55+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08009-70078015942_535875/": "2026-12-18T17:07:55+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70027729701_535875/": "2026-12-18T17:07:55+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -509,7 +520,9 @@
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7181041.html": "2026-12-18T10:40:58+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-con-2-habitaciones-eixample_7181258.html": "2026-12-18T10:40:58+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-sarria-sant-gervasi_7181290.html": "2026-12-18T10:40:58+00:00",
-   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-eixample_7181288.html": "2026-12-18T10:40:58+00:00"
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-eixample_7181288.html": "2026-12-18T10:40:58+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-sarria-sant-gervasi_7181675.html": "2026-12-18T17:08:34+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-sarria-sant-gervasi_7181663.html": "2026-12-18T17:08:34+00:00"
   },
   "zero_runs": 0,
   "baseline": true
