@@ -49,7 +49,8 @@
    "https://www.lucasfox.es/alquilar-vivienda/espana/barcelona/barcelona-ciudad/gracia/piso/bcnr51229.html": "2026-12-08T10:27:31+00:00",
    "https://www.lucasfox.es/alquilar-vivienda/espana/barcelona/barcelona-ciudad/eixample/eixample-derecho/piso/bcnr37683.html": "2026-12-08T10:27:31+00:00",
    "https://www.lucasfox.es/alquilar-vivienda/espana/barcelona/barcelona-ciudad/eixample/eixample-derecho/piso/bcnr51346.html": "2026-12-10T16:10:07+00:00",
-   "https://www.lucasfox.es/alquilar-vivienda/espana/barcelona/barcelona-ciudad/sarria-sant-gervasi/sarria/casa-villa/bcnr69918.html": "2026-12-15T13:00:32+00:00"
+   "https://www.lucasfox.es/alquilar-vivienda/espana/barcelona/barcelona-ciudad/sarria-sant-gervasi/sarria/casa-villa/bcnr69918.html": "2026-12-15T13:00:32+00:00",
+   "https://www.lucasfox.es/alquilar-vivienda/espana/barcelona/barcelona-ciudad/eixample/eixample-derecho/piso/bcnr74390.html": "2026-12-18T11:35:15+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -141,7 +142,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -346,7 +347,12 @@
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70030378795_104700/": "2026-12-18T10:40:12+00:00",
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70033573197_104700/": "2026-12-18T10:40:12+00:00",
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70071462337_104700/": "2026-12-18T10:40:12+00:00",
-   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70013872068_104700/": "2026-12-18T10:40:12+00:00"
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70013872068_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70092793125_104700/": "2026-12-18T11:35:44+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70027902274_104700/": "2026-12-18T11:35:44+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70057217105_104700/": "2026-12-18T11:35:44+00:00",
+   "https://www.pisos.com/alquilar/estudio-sant_marti_el_poblenou08005-70008451443_104700/": "2026-12-18T11:35:44+00:00",
+   "https://www.pisos.com/alquilar/estudio-sant_marti_el_poblenou08005-70082999582_104700/": "2026-12-18T11:35:44+00:00"
   },
   "zero_runs": 0,
   "baseline": true
