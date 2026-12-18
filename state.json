@@ -144,7 +144,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -364,7 +364,10 @@
    "https://www.pisos.com/alquilar/piso-antiga_esquerra_de_eixample08036-70022630229_535875/": "2026-12-18T17:07:55+00:00",
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70079083280_535875/": "2026-12-18T17:07:55+00:00",
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08009-70078015942_535875/": "2026-12-18T17:07:55+00:00",
-   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70027729701_535875/": "2026-12-18T17:07:55+00:00"
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70027729701_535875/": "2026-12-18T17:07:55+00:00",
+   "https://www.pisos.com/alquilar/piso-sant_gervasi_galvany08006-70040658018_535875/": "2026-12-18T17:39:00+00:00",
+   "https://www.pisos.com/alquilar/piso-sant_gervasi_galvany08006-70001399755_535875/": "2026-12-18T17:39:00+00:00",
+   "https://www.pisos.com/alquilar/piso-sarria_sant_gervasi_sarria08017-70093085707_535875/": "2026-12-18T17:39:00+00:00"
   },
   "zero_runs": 0,
   "baseline": true
