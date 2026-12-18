@@ -101,7 +101,8 @@
    "https://www.engelvoelkers.com/es/es/exposes/318ca6b9-5d7c-5312-9442-71b448ecfc04": "2026-12-15T17:58:27+00:00",
    "https://www.engelvoelkers.com/es/es/exposes/016eec0e-3d3d-5298-a266-c1ed4869f30a": "2026-12-15T17:58:27+00:00",
    "https://www.engelvoelkers.com/es/es/exposes/ea94467d-2275-57a0-95f9-17e703507fa1": "2026-12-15T17:58:27+00:00",
-   "https://www.engelvoelkers.com/es/es/exposes/16e3c8ff-302d-5d38-9ced-8c1996e9b003": "2026-12-17T17:13:25+00:00"
+   "https://www.engelvoelkers.com/es/es/exposes/16e3c8ff-302d-5d38-9ced-8c1996e9b003": "2026-12-17T17:13:25+00:00",
+   "https://www.engelvoelkers.com/es/es/exposes/38bd23cb-402c-5657-9823-5d4a87e325ac": "2026-12-18T10:39:39+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -330,7 +331,22 @@
    "https://www.pisos.com/alquilar/piso-eixample_sant_antoni-70051836664_104700/": "2026-12-17T10:16:24+00:00",
    "https://www.pisos.com/alquilar/piso-eixample_sant_antoni-70075517104_104700/": "2026-12-17T10:16:24+00:00",
    "https://www.pisos.com/alquilar/piso-les_tres_torres08017-70008748956_101800/": "2026-12-17T14:45:00+00:00",
-   "https://www.pisos.com/alquilar/piso-sant_gervasi_galvany-70084661338_104700/": "2026-12-18T06:51:33+00:00"
+   "https://www.pisos.com/alquilar/piso-sant_gervasi_galvany-70084661338_104700/": "2026-12-18T06:51:33+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08037-70065707353_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08037-70065880640_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70021202609_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70022426796_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample-70008971513_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample-70085236693_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70036603921_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70032189693_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70090723878_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70054299707_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70016072976_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70030378795_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70033573197_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70071462337_104700/": "2026-12-18T10:40:12+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08010-70013872068_104700/": "2026-12-18T10:40:12+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -482,7 +498,11 @@
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-eixample_7180868.html": "2026-12-18T09:43:26+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-eixample_7180869.html": "2026-12-18T09:43:26+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-eixample_7180865.html": "2026-12-18T09:43:26+00:00",
-   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-terraza-eixample_7180866.html": "2026-12-18T09:43:26+00:00"
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-terraza-eixample_7180866.html": "2026-12-18T09:43:26+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7181041.html": "2026-12-18T10:40:58+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-con-2-habitaciones-eixample_7181258.html": "2026-12-18T10:40:58+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-sarria-sant-gervasi_7181290.html": "2026-12-18T10:40:58+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-eixample_7181288.html": "2026-12-18T10:40:58+00:00"
   },
   "zero_runs": 0,
   "baseline": true
