@@ -144,7 +144,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 1,
+  "zero_runs": 0,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -371,7 +371,7 @@
    "https://www.pisos.com/alquilar/apartamento-la_sagrada_familia08025-70023888711_105600/": "2026-12-19T06:44:12+00:00",
    "https://www.pisos.com/alquilar/piso-la_nova_esquerra_de_eixample08029-70086550512_511311/": "2026-12-20T09:31:18+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "enalquiler": {
@@ -551,7 +551,8 @@
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-y-terraza-eixample_7181993.html": "2026-12-20T08:39:18+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-garaje-eixample_7181514.html": "2026-12-20T13:50:15+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-calle-de-corsega-la-nova-esquerra-de-leixample-barcelona_7182041.html": "2026-12-20T17:48:09+00:00",
-   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7179670.html": "2026-12-21T05:56:25+00:00"
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7179670.html": "2026-12-21T05:56:25+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-calle-de-provenca-la-sagrada-familia-barcelona_7180165.html": "2026-12-21T07:14:36+00:00"
   },
   "zero_runs": 0,
   "baseline": true
