@@ -110,7 +110,7 @@
    "https://www.engelvoelkers.com/es/es/exposes/79f36341-a1fb-5b26-8da3-957a6446b5ea": "2026-12-18T13:29:34+00:00",
    "https://www.engelvoelkers.com/es/es/exposes/05a6e19d-cea7-53c5-a15a-15e34536933c": "2026-12-21T16:43:34+00:00"
   },
-  "zero_runs": 1,
+  "zero_runs": 0,
   "baseline": true
  },
  "Finques Feliu": {
@@ -147,7 +147,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 3,
+  "zero_runs": 0,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -428,7 +428,8 @@
    "https://www.pisos.com/alquilar/piso-la_nova_esquerra_de_eixample-70089900954_106400/": "2026-12-22T23:37:01+00:00",
    "https://www.pisos.com/alquilar/chalet-sarria_sant_gervasi_sarria-70037381020_106400/": "2026-12-22T23:37:01+00:00",
    "https://www.pisos.com/alquilar/chalet-sarria_sant_gervasi_sarria-70063763444_106400/": "2026-12-22T23:37:01+00:00",
-   "https://www.pisos.com/alquilar/chalet-vallvidrera_el_tibidabo_les_planes08017-70059627790_106400/": "2026-12-23T01:01:08+00:00"
+   "https://www.pisos.com/alquilar/chalet-vallvidrera_el_tibidabo_les_planes08017-70059627790_106400/": "2026-12-23T01:01:08+00:00",
+   "https://www.pisos.com/alquilar/piso-antiga_esquerra_de_eixample-70018691866_106400/": "2026-12-23T05:45:46+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -617,7 +618,8 @@
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-terraza-eixample_7180786.html": "2026-12-22T08:51:13+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-terraza-eixample_7180783.html": "2026-12-22T08:51:13+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7182397.html": "2026-12-22T10:45:04+00:00",
-   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-terraza-eixample_7180785.html": "2026-12-23T02:46:22+00:00"
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-terraza-eixample_7180785.html": "2026-12-23T02:46:22+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-sarria-sant-gervasi_7182657.html": "2026-12-23T05:46:02+00:00"
   },
   "zero_runs": 0,
   "baseline": true
