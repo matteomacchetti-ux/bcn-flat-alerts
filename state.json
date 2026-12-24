@@ -30,7 +30,8 @@
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/ciutat-vella/oficina-ref-230p61pmaa-13843": "2026-12-21T09:53:51+00:00",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/ciutat-vella/piso-ref-231lep9ipe-3331": "2026-12-22T11:39:21+00:00",
    "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/les-corts/piso-ref-231p3nag24-19991": "2026-12-23T17:41:21+00:00",
-   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-231leo6dni2b-21404": "2026-12-24T10:50:05+00:00"
+   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/piso-ref-231leo6dni2b-21404": "2026-12-24T10:50:05+00:00",
+   "https://shbarcelona.com/es/alquiler-pisos/larga-estancia/barcelona/eixample/local-ref-231leo6dni2b-21404": "2026-12-24T11:43:14+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -137,7 +138,7 @@
   "seen": {
    "https://housfy.com/alquiler-pisos/p/barcelona/gran-via-de-carles-iii-999351": "2026-12-08T10:27:40+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "Finques Marbà": {
@@ -149,7 +150,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 1,
+  "zero_runs": 0,
   "baseline": true
  },
  "Loca Barcelona": {
