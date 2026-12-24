@@ -113,7 +113,7 @@
    "https://www.engelvoelkers.com/es/es/exposes/79f36341-a1fb-5b26-8da3-957a6446b5ea": "2026-12-18T13:29:34+00:00",
    "https://www.engelvoelkers.com/es/es/exposes/05a6e19d-cea7-53c5-a15a-15e34536933c": "2026-12-21T16:43:34+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "Finques Feliu": {
@@ -138,7 +138,7 @@
   "seen": {
    "https://housfy.com/alquiler-pisos/p/barcelona/gran-via-de-carles-iii-999351": "2026-12-08T10:27:40+00:00"
   },
-  "zero_runs": 11,
+  "zero_runs": 12,
   "baseline": true
  },
  "Finques Marbà": {
@@ -150,7 +150,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 2,
+  "zero_runs": 3,
   "baseline": true
  },
  "Loca Barcelona": {
