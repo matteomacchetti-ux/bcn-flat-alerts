@@ -138,7 +138,7 @@
   "seen": {
    "https://housfy.com/alquiler-pisos/p/barcelona/gran-via-de-carles-iii-999351": "2026-12-08T10:27:40+00:00"
   },
-  "zero_runs": 24,
+  "zero_runs": 25,
   "baseline": true
  },
  "Finques Marbà": {
@@ -150,7 +150,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -439,7 +439,11 @@
    "https://www.pisos.com/alquilar/piso-la_sagrada_familia-70090026802_106400/": "2026-12-23T08:51:04+00:00",
    "https://www.pisos.com/alquilar/chalet-sarria_sant_gervasi_sarria08017-70056654087_106400/": "2026-12-23T08:51:04+00:00",
    "https://www.pisos.com/alquilar/piso-el_fort_pienc08013-70023635964_109200/": "2026-12-24T06:56:30+00:00",
-   "https://www.pisos.com/alquilar/piso-antiga_esquerra_de_eixample08036-70041825216_109200/": "2026-12-25T06:58:16+00:00"
+   "https://www.pisos.com/alquilar/piso-antiga_esquerra_de_eixample08036-70041825216_109200/": "2026-12-25T06:58:16+00:00",
+   "https://www.pisos.com/alquilar/piso-la_sagrada_familia08013-70083346977_104700/": "2026-12-25T10:42:32+00:00",
+   "https://www.pisos.com/alquilar/piso-la_sagrada_familia08013-70080906057_104700/": "2026-12-25T10:42:32+00:00",
+   "https://www.pisos.com/alquilar/estudio-vallvidrera_el_tibidabo_les_planes08017-70016907871_104700/": "2026-12-25T10:42:32+00:00",
+   "https://www.pisos.com/alquilar/estudio-vallvidrera_el_tibidabo_les_planes08017-70004519029_104700/": "2026-12-25T10:42:32+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -639,7 +643,10 @@
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-sant-marti_7183329.html": "2026-12-25T09:45:21+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-eixample_7183253.html": "2026-12-25T09:45:21+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-eixample_7183321.html": "2026-12-25T09:45:21+00:00",
-   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7183295.html": "2026-12-25T09:45:21+00:00"
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7183295.html": "2026-12-25T09:45:21+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7183301.html": "2026-12-25T10:42:56+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7183299.html": "2026-12-25T10:42:56+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-eixample_7183245.html": "2026-12-25T10:42:56+00:00"
   },
   "zero_runs": 0,
   "baseline": true
