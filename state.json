@@ -113,7 +113,7 @@
    "https://www.engelvoelkers.com/es/es/exposes/79f36341-a1fb-5b26-8da3-957a6446b5ea": "2026-12-18T13:29:34+00:00",
    "https://www.engelvoelkers.com/es/es/exposes/05a6e19d-cea7-53c5-a15a-15e34536933c": "2026-12-21T16:43:34+00:00"
   },
-  "zero_runs": 2,
+  "zero_runs": 0,
   "baseline": true
  },
  "Finques Feliu": {
@@ -138,7 +138,7 @@
   "seen": {
    "https://housfy.com/alquiler-pisos/p/barcelona/gran-via-de-carles-iii-999351": "2026-12-08T10:27:40+00:00"
   },
-  "zero_runs": 27,
+  "zero_runs": 28,
   "baseline": true
  },
  "Finques Marbà": {
@@ -150,7 +150,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 3,
+  "zero_runs": 0,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -646,7 +646,9 @@
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7183295.html": "2026-12-25T09:45:21+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7183301.html": "2026-12-25T10:42:56+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7183299.html": "2026-12-25T10:42:56+00:00",
-   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-eixample_7183245.html": "2026-12-25T10:42:56+00:00"
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-eixample_7183245.html": "2026-12-25T10:42:56+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-eixample_7183264.html": "2026-12-25T13:28:26+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-eixample_7183249.html": "2026-12-25T13:28:26+00:00"
   },
   "zero_runs": 0,
   "baseline": true
