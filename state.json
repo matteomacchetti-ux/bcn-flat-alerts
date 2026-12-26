@@ -138,7 +138,7 @@
   "seen": {
    "https://housfy.com/alquiler-pisos/p/barcelona/gran-via-de-carles-iii-999351": "2026-12-08T10:27:40+00:00"
   },
-  "zero_runs": 57,
+  "zero_runs": 58,
   "baseline": true
  },
  "Finques Marbà": {
@@ -443,7 +443,9 @@
    "https://www.pisos.com/alquilar/piso-la_sagrada_familia08013-70083346977_104700/": "2026-12-25T10:42:32+00:00",
    "https://www.pisos.com/alquilar/piso-la_sagrada_familia08013-70080906057_104700/": "2026-12-25T10:42:32+00:00",
    "https://www.pisos.com/alquilar/estudio-vallvidrera_el_tibidabo_les_planes08017-70016907871_104700/": "2026-12-25T10:42:32+00:00",
-   "https://www.pisos.com/alquilar/estudio-vallvidrera_el_tibidabo_les_planes08017-70004519029_104700/": "2026-12-25T10:42:32+00:00"
+   "https://www.pisos.com/alquilar/estudio-vallvidrera_el_tibidabo_les_planes08017-70004519029_104700/": "2026-12-25T10:42:32+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample-70077818212_106400/": "2026-12-26T13:41:27+00:00",
+   "https://www.pisos.com/alquilar/piso-sant_gervasi_galvany-70029274798_106400/": "2026-12-26T13:41:27+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -669,7 +671,7 @@
    "https://www.alkilando.com/ad/113316665": "2026-12-16T16:34:47+00:00",
    "https://www.alkilando.com/ad/113364056": "2026-12-22T17:41:03+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  }
 }
