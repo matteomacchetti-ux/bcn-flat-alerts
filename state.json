@@ -138,7 +138,7 @@
   "seen": {
    "https://housfy.com/alquiler-pisos/p/barcelona/gran-via-de-carles-iii-999351": "2026-12-08T10:27:40+00:00"
   },
-  "zero_runs": 85,
+  "zero_runs": 86,
   "baseline": true
  },
  "Finques Marbà": {
@@ -150,7 +150,7 @@
    "https://www.finquesmarba.com/?property=local-comercial-sants-monjuic": "2026-12-08T10:27:48+00:00",
    "https://www.finquesmarba.com/?property=local-en-alquiler-a-pie-de-calle-en-carrer-del-taquigraf-garriga-ideal-para-oficina-o-negocio-2": "2026-12-08T10:27:48+00:00"
   },
-  "zero_runs": 0,
+  "zero_runs": 1,
   "baseline": true
  },
  "Loca Barcelona": {
@@ -445,7 +445,12 @@
    "https://www.pisos.com/alquilar/estudio-vallvidrera_el_tibidabo_les_planes08017-70016907871_104700/": "2026-12-25T10:42:32+00:00",
    "https://www.pisos.com/alquilar/estudio-vallvidrera_el_tibidabo_les_planes08017-70004519029_104700/": "2026-12-25T10:42:32+00:00",
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample-70077818212_106400/": "2026-12-26T13:41:27+00:00",
-   "https://www.pisos.com/alquilar/piso-sant_gervasi_galvany-70029274798_106400/": "2026-12-26T13:41:27+00:00"
+   "https://www.pisos.com/alquilar/piso-sant_gervasi_galvany-70029274798_106400/": "2026-12-26T13:41:27+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample-70025640379_106400/": "2026-12-27T08:40:36+00:00",
+   "https://www.pisos.com/alquilar/piso-barcelona_capital_eixample-70039684049_106400/": "2026-12-27T08:40:36+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample-70062798260_106400/": "2026-12-27T08:40:36+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample-70045117360_106400/": "2026-12-27T08:40:36+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample-70094410312_106400/": "2026-12-27T08:40:36+00:00"
   },
   "zero_runs": 0,
   "baseline": true
