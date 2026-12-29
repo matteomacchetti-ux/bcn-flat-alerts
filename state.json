@@ -137,9 +137,10 @@
  },
  "Housfy": {
   "seen": {
-   "https://housfy.com/alquiler-pisos/p/barcelona/gran-via-de-carles-iii-999351": "2026-12-08T10:27:40+00:00"
+   "https://housfy.com/alquiler-pisos/p/barcelona/gran-via-de-carles-iii-999351": "2026-12-08T10:27:40+00:00",
+   "https://housfy.com/alquiler-pisos/p/barcelona/carrer-de-la-diputacio-966719": "2026-12-29T17:18:57+00:00"
   },
-  "zero_runs": 148,
+  "zero_runs": 0,
   "baseline": true
  },
  "Finques Marbà": {
@@ -455,7 +456,8 @@
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample-70094410312_106400/": "2026-12-27T08:40:36+00:00",
    "https://www.pisos.com/alquilar/piso-la_sagrada_familia-70071888106_109200/": "2026-12-28T17:43:36+00:00",
    "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70018012127_109800/": "2026-12-29T12:14:00+00:00",
-   "https://www.pisos.com/alquilar/piso-sarria_sant_gervasi_sarria08017-70054835591_518209/": "2026-12-29T15:21:21+00:00"
+   "https://www.pisos.com/alquilar/piso-sarria_sant_gervasi_sarria08017-70054835591_518209/": "2026-12-29T15:21:21+00:00",
+   "https://www.pisos.com/alquilar/piso-la_dreta_de_eixample08007-70046997794_101800/": "2026-12-29T17:19:21+00:00"
   },
   "zero_runs": 0,
   "baseline": true
@@ -667,7 +669,10 @@
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-aire-acondicionado-sant-marti_7183410.html": "2026-12-26T09:32:47+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-gracia_7183466.html": "2026-12-27T16:32:37+00:00",
    "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-sant-andreu_7178670.html": "2026-12-28T21:14:38+00:00",
-   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-sarria-sant-gervasi_7183719.html": "2026-12-29T07:12:02+00:00"
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-sarria-sant-gervasi_7183719.html": "2026-12-29T07:12:02+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-amueblado-ascensor-eixample_7183998.html": "2026-12-29T17:19:37+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/alquiler-piso-ascensor-eixample_7183890.html": "2026-12-29T17:19:37+00:00",
+   "https://www.enalquiler.com/alquiler_piso_barcelona/piso-en-calle-de-pi-i-margall-el-camp-den-grassot-i-gracia-nova-barcelona_7183937.html": "2026-12-29T17:19:37+00:00"
   },
   "zero_runs": 0,
   "baseline": true
